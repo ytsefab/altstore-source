@@ -18,11 +18,11 @@
       "versions": [
         {
           "version": "1.3",
-          "buildVersion": "14",
-          "date": "2026-11-29",
-          "localizedDescription": "Build v16",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v16/ServerHub.ipa",
-          "size": 25792246,
+          "buildVersion": "15",
+          "date": "2026-11-30",
+          "localizedDescription": "Build v17",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v17/ServerHub.ipa",
+          "size": 25792248,
           "minOSVersion": "26.0"
         }
       ],
