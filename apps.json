@@ -81,12 +81,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.2",
-          "buildVersion": "3",
+          "version": "1.3",
+          "buildVersion": "4",
           "date": "2026-12-24",
-          "localizedDescription": "• Nouveau look Atelier.\n• Photos mieux protégées : elles sont gardées si tu quittes l'app ou si l'enregistrement échoue.\n• Minuteur, flash et reprise de la caméra corrigés.",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v22/Pellicule.ipa",
-          "size": 240007,
+          "localizedDescription": "• Nouveau bouton Pellicule pour le centre de contrôle (iOS 18 ou plus). Garde l'extension si AltStore pose la question.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v23/Pellicule.ipa",
+          "size": 257352,
           "minOSVersion": "16.0"
         }
       ],
