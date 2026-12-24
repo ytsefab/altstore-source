@@ -81,12 +81,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4",
-          "buildVersion": "5",
-          "date": "2026-12-24",
-          "localizedDescription": "• Ultra grand-angle 0,5× sur les iPhone qui en ont un.\n• Meilleure qualité photo et couleurs plus riches.\n• Photos plus rapprochées : le déclencheur se libère plus vite.",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v24/Pellicule.ipa",
-          "size": 269291,
+          "version": "1.5",
+          "buildVersion": "6",
+          "date": "2026-12-25",
+          "localizedDescription": "• Six nouveaux effets : halo lumineux, fuite de lumière, poussières et rayures, franges de couleur, date incrustée et cadres.\n• Intensité réglable pour les filtres et la plupart des effets.\n• Bouton Éteindre pour couper tous les effets d'un coup.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v25/Pellicule.ipa",
+          "size": 314797,
           "minOSVersion": "16.0"
         }
       ],
