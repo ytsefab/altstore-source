@@ -17,12 +17,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.3",
-          "buildVersion": "17",
+          "version": "1.4",
+          "buildVersion": "18",
           "date": "2026-12-24",
-          "localizedDescription": "Build v19",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v19/ServerHub.ipa",
-          "size": 23925782,
+          "localizedDescription": "• L'app vérifie qu'elle est bien à la maison ou sur le VPN avant d'envoyer un mot de passe (Réglages → Serveurs reconnus).\n• Dépenses : un règlement renvoyé après une coupure n'est plus compté deux fois.\n• Alertes, accueil et widgets : plus de fausse panne, un service en doute est « non vérifié ».\n• Une confirmation est demandée avant chaque suppression, et les échecs s'affichent.\n• Sauvegarde des photos plus fiable, avec pause et reprise.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v20/ServerHub.ipa",
+          "size": 24430256,
           "minOSVersion": "26.0"
         }
       ],
