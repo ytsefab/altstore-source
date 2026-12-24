@@ -17,12 +17,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4",
-          "buildVersion": "18",
+          "version": "1.5",
+          "buildVersion": "19",
           "date": "2026-12-24",
-          "localizedDescription": "• L'app vérifie qu'elle est bien à la maison ou sur le VPN avant d'envoyer un mot de passe (Réglages → Serveurs reconnus).\n• Dépenses : un règlement renvoyé après une coupure n'est plus compté deux fois.\n• Alertes, accueil et widgets : plus de fausse panne, un service en doute est « non vérifié ».\n• Une confirmation est demandée avant chaque suppression, et les échecs s'affichent.\n• Sauvegarde des photos plus fiable, avec pause et reprise.",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v20/ServerHub.ipa",
-          "size": 24430256,
+          "localizedDescription": "• Dépenses : « Solder » indique maintenant quelles dépenses il règle. Une dépense ajoutée entre-temps reste due.\n• Une dépense soldée ne change plus de montant ni de payeur et ne se supprime plus ; l'app dit pourquoi.\n• Agenda, Tâches et Courses : sans serveur, les dernières données restent affichées, avec leur date.\n• Accueil : une tuile qui n'est pas à jour indique l'heure de son relevé, et tout se recharge au retour à la maison.\n• Vidéos : le bouton AirPlay n'est plus caché.\n• Hors de la maison, l'app cherche tes serveurs moins souvent.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v21/ServerHub.ipa",
+          "size": 24548311,
           "minOSVersion": "26.0"
         }
       ],
