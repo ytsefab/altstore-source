@@ -81,12 +81,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.5",
-          "buildVersion": "6",
+          "version": "1.6",
+          "buildVersion": "7",
           "date": "2026-12-25",
-          "localizedDescription": "• Six nouveaux effets : halo lumineux, fuite de lumière, poussières et rayures, franges de couleur, date incrustée et cadres.\n• Intensité réglable pour les filtres et la plupart des effets.\n• Bouton Éteindre pour couper tous les effets d'un coup.",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v25/Pellicule.ipa",
-          "size": 314797,
+          "localizedDescription": "• Double exposition : deux prises superposées en une seule photo, la première visible en transparence pour cadrer la seconde.\n• Le halo lumineux ne teinte plus les ciels gris et les murs clairs.\n• Curseurs d'intensité plus précis.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v26/Pellicule.ipa",
+          "size": 333870,
           "minOSVersion": "16.0"
         }
       ],
