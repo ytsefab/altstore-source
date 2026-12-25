@@ -81,12 +81,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.6",
-          "buildVersion": "7",
+          "version": "1.7",
+          "buildVersion": "8",
           "date": "2026-12-25",
-          "localizedDescription": "• Double exposition : deux prises superposées en une seule photo, la première visible en transparence pour cadrer la seconde.\n• Le halo lumineux ne teinte plus les ciels gris et les murs clairs.\n• Curseurs d'intensité plus précis.",
-          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v26/Pellicule.ipa",
-          "size": 333870,
+          "localizedDescription": "• Modifier une photo déjà enregistrée : filtres, flou, effets et format, sur n'importe quelle photo. Une copie est créée, l'originale ne change pas.\n• Les effets Halo et Franges sont retirés.\n• Les photos avec effets gardent leur date de prise de vue.",
+          "downloadURL": "https://github.com/ytsefab/altstore-source/releases/download/v27/Pellicule.ipa",
+          "size": 377902,
           "minOSVersion": "16.0"
         }
       ],
